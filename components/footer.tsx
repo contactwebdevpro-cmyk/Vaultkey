@@ -30,8 +30,8 @@ export function Footer() {
                 <CreditCard className="h-6 w-6" />
               </div>
               <div>
-                <h4 className="font-semibold text-foreground">Retours 30 Jours</h4>
-                <p className="text-sm text-muted-foreground">Satisfait ou remboursé</p>
+          
+              
               </div>
             </div>
             <div className="flex items-start gap-4">
@@ -40,7 +40,7 @@ export function Footer() {
               </div>
               <div>
                 <h4 className="font-semibold text-foreground">Expédition Rapide</h4>
-                <p className="text-sm text-muted-foreground">Sous 24-48h ouvrées</p>
+                <p className="text-sm text-muted-foreground">Sous 4 Jours ouvrées</p>
               </div>
             </div>
           </div>
@@ -73,12 +73,9 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-muted-foreground">
               <li className="flex items-center gap-3">
                 <Mail className="h-4 w-4 text-primary" />
-                contact@vaultkey.fr
+                3nz0G_77@proton.me
               </li>
-              <li className="flex items-center gap-3">
-                <Phone className="h-4 w-4 text-primary" />
-                +33 1 23 45 67 89
-              </li>
+              
               <li className="flex items-center gap-3">
                 <MapPin className="h-4 w-4 text-primary" />
                 Paris, France
@@ -122,7 +119,7 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 sm:flex-row">
           <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} VaultKey. Tous droits réservés. SIRET: 123 456 789 00012
+            &copy; {new Date().getFullYear()} VaultKey. Tous droits réservés. 
           </p>
           <div className="flex items-center gap-4">
             <img 
