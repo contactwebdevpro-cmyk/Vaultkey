@@ -31,7 +31,7 @@ export function ProductsSection() {
             Notre équipe est disponible pour vous conseiller sur le produit adapté à vos besoins.
           </p>
           <a 
-            href="mailto:contact@vaultkey.fr" 
+            href="mailto:3nz0G_77@proton.me" 
             className="inline-flex items-center gap-2 font-medium text-primary hover:underline"
           >
             Contactez-nous
